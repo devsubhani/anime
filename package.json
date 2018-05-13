@@ -14,7 +14,7 @@
     "lib"
   ],
   "scripts": {
-    "build": "node build"
+    "build": "node init && node build"
   },
   "bugs": {
     "url": "https://github.com/juliangarnier/anime/issues"
